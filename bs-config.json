@@ -1,0 +1,6 @@
+{
+  "server": { "baseDir": "./" },
+  "files": ["./**/*.html", "./assets/css/*.css"],
+  "open": true,
+  "port": 3000
+}

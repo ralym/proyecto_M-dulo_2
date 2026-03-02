@@ -1,0 +1,149 @@
+    <!doctype html>
+    <html lang="es">
+    <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>Tienda Demo - Módulo 2</title>
+
+<!-- Bootstrap CSS (desde node_modules) -->
+<link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+<!-- Open Iconic CSS (desde node_modules) -->
+<link rel="stylesheet" href="node_modules/open-iconic/font/css/open-iconic-bootstrap.min.css">
+
+<!-- Estilos propios -->
+<link rel="stylesheet" href="assets/css/styles.css">
+
+    </head>
+    <body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Tienda<span class="badge badge-gold ml-2">M2</span></a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav"
+      aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <main class="app-content">
+      <div class="container">
+
+        <div class="hero mb-4">
+          <!-- Banner -->
+          <img src="assets/img/banner.jpg" alt="Banner promocional">
+          <div class="hero-caption">
+            <h1>Promo de temporada</h1>
+            <p>Productos seleccionados con envío rápido. Explora el catálogo y deja tu consulta.</p>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center justify-content-between mb-3">
+          <h2 class="h4 m-0 font-weight-bold">Productos destacados</h2>
+          <a class="btn btn-outline-dark btn-sm" href="pages/productos.html">
+            Ver tabla <span class="oi oi-chevron-right ml-1" aria-hidden="true"></span>
+          </a>
+        </div>
+
+        <!-- Cards -->
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card product-card h-100">
+              <img class="card-img-top" src="assets/img/prod1.jpg" alt="Auriculares">
+              <div class="card-body">
+                <h5 class="card-title">Auriculares Pro</h5>
+                <p class="card-text text-muted">Sonido nítido, micrófono integrado y diseño cómodo.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">Bs. 199</small>
+                <a href="pages/contacto.html" class="btn btn-dark btn-sm">Consultar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card h-100">
+              <img class="card-img-top" src="assets/img/prod2.jpg" alt="Teclado mecánico">
+              <div class="card-body">
+                <h5 class="card-title">Teclado Mecánico</h5>
+                <p class="card-text text-muted">Respuesta rápida, retroiluminación y switches resistentes.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">Bs. 349</small>
+                <a href="pages/contacto.html" class="btn btn-dark btn-sm">Consultar</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 mb-4">
+            <div class="card product-card h-100">
+              <img class="card-img-top" src="assets/img/prod3.jpg" alt="Mochila urbana">
+              <div class="card-body">
+                <h5 class="card-title">Mochila Urbana</h5>
+                <p class="card-text text-muted">Espacio para laptop, materiales durables y estilo moderno.</p>
+              </div>
+              <div class="card-footer d-flex justify-content-between align-items-center">
+                <small class="text-muted">Bs. 159</small>
+                <a href="pages/contacto.html" class="btn btn-dark btn-sm">Consultar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="alert alert-light border d-flex align-items-center" role="alert">
+          <span class="oi oi-info mr-2" aria-hidden="true"></span>
+          <div class="text-muted mb-0">Tip: revisa la tabla con scroll y los íconos Open Iconic en la página de Productos.</div>
+        </div>
+
+      </div>
+    </main>
+
+    <footer class="py-4 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-5 mb-3 mb-md-0">
+        <h6 class="mb-2 font-weight-bold">Tienda Demo</h6>
+        <p class="mb-2 text-muted">Proyecto académico para práctica de Bootstrap (Módulo 2).</p>
+        <address class="mb-0 text-muted">
+          Av. Principal #123, La Paz - Bolivia<br>
+          Horario: Lun–Vie 09:00–18:00
+        </address>
+      </div>
+      <div class="col-md-3 mb-3 mb-md-0">
+        <h6 class="mb-2 font-weight-bold">Redes</h6>
+        <ul class="list-unstyled mb-0">
+          <li><span class="oi oi-globe mr-2" aria-hidden="true"></span><a href="#" class="text-muted">Sitio</a></li>
+          <li><span class="oi oi-envelope-closed mr-2" aria-hidden="true"></span><a href="#" class="text-muted">Email</a></li>
+          <li><span class="oi oi-chat mr-2" aria-hidden="true"></span><a href="#" class="text-muted">Soporte</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="mb-2 font-weight-bold">Nota</h6>
+        <p class="mb-0 text-muted">Navbar fija, breadcrumbs, cards con imágenes, tabla con íconos y formulario completo.</p>
+      </div>
+    </div>
+    <hr class="my-3">
+    <div class="d-flex justify-content-between align-items-center">
+      <small class="text-muted">© 2026 Tienda Demo</small>
+      <small class="text-muted">Hecho con Bootstrap 4</small>
+    </div>
+  </div>
+</footer>
+
+<!-- JS (desde node_modules) -->
+<script src="node_modules/jquery/dist/jquery.min.js"></script>
+<script src="node_modules/popper.js/dist/umd/popper.min.js"></script>
+<script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+
+    </body>
+    </html>
